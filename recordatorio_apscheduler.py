@@ -20,8 +20,8 @@ def ask_task():
     return memo
 
 def show_memo(task):
-    hora_actual = datetime.now().strftime("%H:%M:%S")
-    print(f"\n{hora_actual} - Recordatorio: {task}")
+    current_time = datetime.datetime.now().strftime("%H:%M:%S")
+    print(f"\n{current_time} - Recordatorio: {task}")
 
 if __name__ == "__main__":
     memo = ask_task()
